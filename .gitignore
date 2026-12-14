@@ -1,0 +1,18 @@
+node_modules/
+dist/
+output/
+.playwright-cli/
+.unlazy/
+.DS_Store
+
+# Local legacy material kept outside the GitHub project snapshot.
+_claude-backup/
+public/assets/
+public/project-assets/branding/tibet-parent-logo.png
+public/project-assets/images/potala-r1-fixed-overview.jpg
+public/project-assets/images/potala-realistic-overview.jpg
+public/project-assets/maps/tibet-gold-landmarks.png
+public/project-assets/maps/world-map-relief.png
+public/project-assets/models/potala-environment.glb
+public/project-assets/models/potala-r1-fixed.glb
+public/project-assets/models/potala-realistic.glb

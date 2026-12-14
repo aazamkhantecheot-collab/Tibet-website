@@ -1,0 +1,9 @@
+# Keep large binary scene assets out of text diffs on GitHub.
+*.blend binary
+*.glb binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.mp3 binary
+*.ttf binary
+*.wasm binary
